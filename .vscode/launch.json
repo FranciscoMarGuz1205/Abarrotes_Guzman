@@ -1,0 +1,1 @@
+{"version":"0.2.0","configurations":[{"name":"Abarrotes: computadora","type":"debugpy","request":"launch","program":"${workspaceFolder}/server.py","console":"integratedTerminal"},{"name":"Abarrotes: computadora y celular","type":"debugpy","request":"launch","program":"${workspaceFolder}/server.py","args":["--host","0.0.0.0"],"console":"integratedTerminal"}]}
