@@ -159,3 +159,22 @@ El repositorio y el despliegue todavía no se han creado como parte de esta entr
 **Capturas:** pendientes de capturar en tu instalación y añadir a `docs/capturas/`. La guía `docs/ENTREGA.md` indica las pantallas necesarias. No se incluyen capturas ficticias de un uso en celular ni conclusiones atribuidas a integrantes inexistentes.
 
 **Conclusión del autor:** completar después de ejecutar, revisar y modificar el proyecto. Explica qué aprendiste, qué corregiste y qué parte del código puedes demostrar. Esta carpeta es una base funcional para trabajar, no el reporte ni el video final de la actividad.
+
+
+## Evidencias de funcionamiento
+
+Se probó la aplicación en computadora con la cuenta de dueño
+y en un celular con la cuenta de empleado, conectados al mismo
+servidor mediante la red local.
+
+Ambos dispositivos mostraron los mismos datos: $462.00 en ventas,
+11 productos activos y 3 productos por reponer. También coincidieron
+los movimientos de venta de aceite vegetal de 7 y 4 piezas.
+
+### Computadora
+![Inicio como dueño](docs/capturas/inicio-computadora.png)
+
+### Celular
+![Inicio como empleado](docs/capturas/inicio-celular.jpeg)
+
+![Actividad compartida](docs/capturas/actividad-celular.jpeg)
